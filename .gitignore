@@ -486,3 +486,6 @@ Doxygen/
 /docs/coverage-report/
 # Written by the ci/ scripts
 /coverage-report/
+
+# Claude Code local settings
+.claude/settings.local.json
